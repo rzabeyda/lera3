@@ -1,0 +1,12 @@
+[Unit]
+Description=Antire Ope registration API
+After=network.target
+
+[Service]
+WorkingDirectory=/opt/lera3
+ExecStart=/usr/bin/python3 -m uvicorn server:app --host 127.0.0.1 --port 8096
+EnvironmentFile=-/opt/lera3/.env
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
