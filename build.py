@@ -290,7 +290,7 @@ def foot():
     return f'''
 <footer>
  <div class="wrap fgrid">
-  <div><img src="/img/logo.png?v=2" alt="Antire Õpe"><p>ANTIRE GRUPP OÜ<br>{sp('Registrikood','Рег. код')}: 14686350<br>Maleva 2C, Tallinn</p></div>
+  <div><img src="/img/logo.png?v=2" alt="Antire Õpe"><p>ANTIRE GRUPP OÜ<br>{sp('Registrikood','Рег. код')}: 14686350<br>{sp('Majandustegevusteade nr','Уведомление о хозяйственной деятельности №')} 262867<br>Maleva 2C, Tallinn</p></div>
   <div><h4>{sp('Koolitused','Программы')}</h4>{''.join(f'<a href="/programm/{c["slug"]}">{sp(c["et"], c["ru"])}</a>' for c in COURSES)}</div>
   <div><h4>{sp('Dokumendid','Документы')}</h4>{docs}</div>
   <div><h4>{sp('Kontakt','Контакты')}</h4><a href="tel:{PHONE_HREF}">{PHONE}</a><a href="mailto:{MAIL}">{MAIL}</a></div>
@@ -406,7 +406,7 @@ def page_index():
  <div class="wrap">
   <h2>{sp('Kontakt','Контакты')}</h2>
   <div class="contacts">
-   <div><small>{sp('Ettevõte','Компания')}</small><b>ANTIRE GRUPP OÜ</b><br>{sp('Registrikood','Рег. код')}: 14686350</div>
+   <div><small>{sp('Ettevõte','Компания')}</small><b>ANTIRE GRUPP OÜ</b><br>{sp('Registrikood','Рег. код')}: 14686350<br>{sp('Majandustegevusteade nr','Уведомление о хозяйственной деятельности №')} 262867</div>
    <div><small>{sp('Aadress','Адрес')}</small><b>Maleva 2C, Tallinn</b></div>
    <div><small>{sp('E-post','E-mail')}</small><a href="mailto:{MAIL}">{MAIL}</a></div>
    <div><small>{sp('Telefon','Телефон')}</small><a href="tel:{PHONE_HREF}">{PHONE}</a></div>
